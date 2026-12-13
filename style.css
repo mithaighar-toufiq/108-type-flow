@@ -1,0 +1,18 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:Consolas,monospace;background:#1a1d21;color:#d8dee6}
+header{display:flex;gap:14px;align-items:center;padding:18px 22px;background:#121417;border-bottom:3px solid #ffb454}
+h1{margin:0;font-size:26px}.tag{color:#ffb454;font-size:13px}
+main{max-width:900px;margin:auto;padding:20px}
+.card{background:#21262c;border:1px solid #333b44;border-radius:10px;padding:20px;margin-bottom:18px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:120px}
+select,button{padding:11px;border-radius:7px;border:1px solid #3d4652;background:#161a1f;color:#d8dee6;font-family:inherit;font-size:15px}
+button{background:#ffb454;color:#1a1d21;font-weight:bold;border:none;cursor:pointer}button.ghost{background:#2c333c;color:#d8dee6}
+#prompt{font-size:23px;line-height:1.7;letter-spacing:.5px;padding:18px;background:#161a1f;border-radius:8px;min-height:110px;word-wrap:break-word}
+#prompt .ok{color:#7be2a8}#prompt .bad{color:#ff7a7a;background:rgba(255,60,60,.14)}#prompt .cur{border-bottom:3px solid #ffb454}#prompt .todo{color:#7c8896}
+#typing{width:100%;padding:14px;font-size:18px;font-family:inherit;border-radius:8px;border:2px solid #3d4652;background:#121417;color:#fff;margin-top:14px}
+#typing:focus{border-color:#ffb454;outline:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:16px 0}
+.stat{background:#161a1f;border-radius:8px;padding:14px;text-align:center}.stat b{font-size:27px;display:block;color:#ffb454}.stat span{font-size:12px;color:#7c8896}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px;border-bottom:1px solid #333b44;text-align:left}
+.err{color:#ff7a7a;min-height:20px}.empty{color:#7c8896;font-style:italic}
+footer{text-align:center;padding:22px;color:#7c8896}
